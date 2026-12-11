@@ -57,3 +57,5 @@ categories:
 - 出现 `limiting requests, excess: x.xxx by zone "ytgzrest_qps_perip"`：说明该客户端请求太快，**触发了 QPS 限流**。
 - 出现 `limiting connections by zone "ytgzrest_perip"`：说明该客户端保持了大量长连接未释放，**触发了并发数限制**。
 - 出现 `limiting connections by zone "ytgzrest_global"`：说明所有客户端的连接总和过大，**触发了全局并发限制**，后端可能处于堵塞状态，可能需要调整参数或者优化应用。
+## 4 扩展 max_conns
+前三节内容，控制的是nginx上层的应用请求，也就是对通过nginx的请求进行限流。另外可以通过max_conns对nginx下游的应用进行流量控制实现对下游应用保护。
