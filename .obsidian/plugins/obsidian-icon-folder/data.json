@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "SiNginx",
       "SiDocker",
       "SiDebian",
       "TiPackages",
-      "SiPowershell",
-      "LiUser"
+      "SiPowershell"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -84,5 +84,6 @@
   "docs/blogs/Windows/脚本": "SiPowershell",
   "docs/blogs/软件工程": "TiPackages",
   "docs/blogs/Linux/Debian": "SiDebian",
-  "docs/blogs/Docker": "SiDocker"
+  "docs/blogs/Docker": "SiDocker",
+  "docs/blogs/Nginx": "SiNginx"
 }
